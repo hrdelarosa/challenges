@@ -1,0 +1,22 @@
+{
+  "name": "halloween",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch:ts": "tsc --watch",
+    "dev": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/index.js\"",
+    "dev:surviveRoulette": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/surviveRoulette.js\"",
+    "dev:changeLock": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/changeLock.js\"",
+    "dev:searchPhone": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/searchPhone.js\"",
+    "dev:myersCalendar": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/myersCalendar.js\"",
+    "dev:countSheep": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/countSheep.js\"",
+    "dev:translatePossessed": "npm run build && concurrently --prefix none --names \"tsc,node\" --prefix-colors \"gray,cyan\" \"npm:watch:ts\" \"node --watch ./dist/translatePossessed.js\"",
+    "start": "node ./dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "concurrently": "^8.2.0"
+  }
+}
